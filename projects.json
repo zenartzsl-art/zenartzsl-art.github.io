@@ -74,6 +74,18 @@
         "latest/SANKA/2.png",
         "latest/SANKA/3.png"
       ]
+    },
+    {
+      "title": "MANEL - LUXURY FLOWERS",
+      "category": "Branding",
+      "description": "Full branding project for MANEL - LUXURY FLOWER CREATIONS",
+      "cover": "/uploads/2 1-1.png",
+      "images": [
+        "/uploads/2.png",
+        "/uploads/3.png",
+        "/uploads/4.png",
+        "/uploads/5.png"
+      ]
     }
   ],
   "collections": [
@@ -84,10 +96,22 @@
       "category": "Branding",
       "cover": "logos/logo (14).png",
       "images": [
-        "logos/logo (2).png", "logos/logo (3).png", "logos/logo (4).png", "logos/logo (5).png",
-        "logos/logo (6).png", "logos/logo (7).png", "logos/logo (8).png", "logos/logo (9).png",
-        "logos/logo (10).png", "logos/logo (11).png", "logos/logo (12).png", "logos/logo (13).png",
-        "logos/logo (14).png", "logos/logo (15).png", "logos/logo (16).png", "logos/logo (17).png"
+        "logos/logo (2).png",
+        "logos/logo (3).png",
+        "logos/logo (4).png",
+        "logos/logo (5).png",
+        "logos/logo (6).png",
+        "logos/logo (7).png",
+        "logos/logo (8).png",
+        "logos/logo (9).png",
+        "logos/logo (10).png",
+        "logos/logo (11).png",
+        "logos/logo (12).png",
+        "logos/logo (13).png",
+        "logos/logo (14).png",
+        "logos/logo (15).png",
+        "logos/logo (16).png",
+        "logos/logo (17).png"
       ]
     },
     {
@@ -97,9 +121,21 @@
       "category": "Social Media",
       "cover": "img/social10.png",
       "images": [
-        "img/social.png", "img/social1.png", "img/social3.png", "img/social4.png", "img/social5.png",
-        "img/social6.png", "img/social7.png", "img/social8.png", "img/social9.png", "img/social10.png",
-        "img/social11.png", "img/social12.png", "img/social13.png", "img/social14.png", "img/social15.png"
+        "img/social.png",
+        "img/social1.png",
+        "img/social3.png",
+        "img/social4.png",
+        "img/social5.png",
+        "img/social6.png",
+        "img/social7.png",
+        "img/social8.png",
+        "img/social9.png",
+        "img/social10.png",
+        "img/social11.png",
+        "img/social12.png",
+        "img/social13.png",
+        "img/social14.png",
+        "img/social15.png"
       ]
     },
     {
@@ -109,8 +145,14 @@
       "category": "Print & Packaging",
       "cover": "Posters/poster (2).png",
       "images": [
-        "Posters/poster (1).png", "Posters/poster (2).png", "Posters/poster (3).png", "Posters/poster (4).png",
-        "Posters/poster (5).png", "Posters/poster (6).png", "Posters/poster (7).png", "Posters/poster (8).png"
+        "Posters/poster (1).png",
+        "Posters/poster (2).png",
+        "Posters/poster (3).png",
+        "Posters/poster (4).png",
+        "Posters/poster (5).png",
+        "Posters/poster (6).png",
+        "Posters/poster (7).png",
+        "Posters/poster (8).png"
       ]
     },
     {
@@ -120,8 +162,13 @@
       "category": "Print & Packaging",
       "cover": "pack/pack (5).png",
       "images": [
-        "pack/pack (1).png", "pack/pack (2).png", "pack/pack (3).png", "pack/pack (4).png",
-        "pack/pack (5).png", "pack/pack (6).png", "pack/pack (7).png"
+        "pack/pack (1).png",
+        "pack/pack (2).png",
+        "pack/pack (3).png",
+        "pack/pack (4).png",
+        "pack/pack (5).png",
+        "pack/pack (6).png",
+        "pack/pack (7).png"
       ]
     },
     {
@@ -131,8 +178,12 @@
       "category": "Print & Packaging",
       "cover": "leaflets/leaflet (1).jpg",
       "images": [
-        "leaflets/leaflet (1).jpg", "leaflets/leaflet (1).png", "leaflets/leaflet (2).png",
-        "leaflets/leaflet (3).png", "leaflets/leaflet (4).png", "leaflets/leaflet (5).png"
+        "leaflets/leaflet (1).jpg",
+        "leaflets/leaflet (1).png",
+        "leaflets/leaflet (2).png",
+        "leaflets/leaflet (3).png",
+        "leaflets/leaflet (4).png",
+        "leaflets/leaflet (5).png"
       ]
     }
   ]
