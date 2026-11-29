@@ -27,6 +27,18 @@
         "/uploads/3.png",
         "/uploads/5.png"
       ]
+    },
+    {
+      "title": "G26 CLOTHING",
+      "category": "Branding",
+      "description": "Full branding for Street wear clothing brand - G26",
+      "cover": "/uploads/1.png",
+      "images": [
+        "/uploads/2.png",
+        "/uploads/3.png",
+        "/uploads/4.png",
+        "/uploads/5.png"
+      ]
     }
   ],
   "about": {
