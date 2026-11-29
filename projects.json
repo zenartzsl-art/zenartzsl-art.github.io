@@ -1,6 +1,18 @@
 {
   "featured": [
     {
+      "title": "MANEL - LUXURY FLOWERS",
+      "category": "Branding",
+      "description": "Full branding project for MANEL - LUXURY FLOWER CREATIONS",
+      "cover": "/uploads/2 1-1.png",
+      "images": [
+        "/uploads/2.png",
+        "/uploads/3.png",
+        "/uploads/4.png",
+        "/uploads/5.png"
+      ]
+    },
+    {
       "title": "YOUNGROMA",
       "category": "Branding",
       "description": "Complete brand identity and logo presentation.",
@@ -11,44 +23,6 @@
         "latest/youngroma/3.png",
         "latest/youngroma/4.png",
         "latest/youngroma/5.png"
-      ]
-    },
-    {
-      "title": "NIMZ CLOTHING",
-      "category": "Branding",
-      "description": "Apparel brand mark and visual guidelines.",
-      "cover": "latest/NIMZ/4.png",
-      "images": [
-        "latest/NIMZ/1.png",
-        "latest/NIMZ/2.png",
-        "latest/NIMZ/3.png",
-        "latest/NIMZ/4.png",
-        "latest/NIMZ/5.png"
-      ]
-    },
-    {
-      "title": "GALLERY 26 CLOTHING",
-      "category": "Branding",
-      "description": "Modern clothing label logo and mockups.",
-      "cover": "latest/G26/5.png",
-      "images": [
-        "latest/G26/1.png",
-        "latest/G26/2.png",
-        "latest/G26/3.png",
-        "latest/G26/4.png",
-        "latest/G26/5.png"
-      ]
-    },
-    {
-      "title": "MOI GARDEN CAFE",
-      "category": "Branding",
-      "description": "Warm cafe identity, signage, and packaging visuals.",
-      "cover": "latest/MOI/1.png",
-      "images": [
-        "latest/MOI/1.png",
-        "latest/MOI/2.png",
-        "latest/MOI/3.png",
-        "latest/MOI/4.png"
       ]
     },
     {
@@ -65,6 +39,19 @@
       ]
     },
     {
+      "title": "GALLERY 26 CLOTHING",
+      "category": "Branding",
+      "description": "Modern clothing label logo and mockups.",
+      "cover": "latest/G26/5.png",
+      "images": [
+        "latest/G26/1.png",
+        "latest/G26/2.png",
+        "latest/G26/3.png",
+        "latest/G26/4.png",
+        "latest/G26/5.png"
+      ]
+    },
+    {
       "title": "SANKA BOYS",
       "category": "Branding",
       "description": "Custom emblem and brand identity.",
@@ -76,15 +63,28 @@
       ]
     },
     {
-      "title": "MANEL - LUXURY FLOWERS",
+      "title": "NIMZ CLOTHING",
       "category": "Branding",
-      "description": "Full branding project for MANEL - LUXURY FLOWER CREATIONS",
-      "cover": "/uploads/2 1-1.png",
+      "description": "Apparel brand mark and visual guidelines.",
+      "cover": "latest/NIMZ/4.png",
       "images": [
-        "/uploads/2.png",
-        "/uploads/3.png",
-        "/uploads/4.png",
-        "/uploads/5.png"
+        "latest/NIMZ/1.png",
+        "latest/NIMZ/2.png",
+        "latest/NIMZ/3.png",
+        "latest/NIMZ/4.png",
+        "latest/NIMZ/5.png"
+      ]
+    },
+    {
+      "title": "MOI GARDEN CAFE",
+      "category": "Branding",
+      "description": "Warm cafe identity, signage, and packaging visuals.",
+      "cover": "latest/MOI/1.png",
+      "images": [
+        "latest/MOI/1.png",
+        "latest/MOI/2.png",
+        "latest/MOI/3.png",
+        "latest/MOI/4.png"
       ]
     }
   ],
