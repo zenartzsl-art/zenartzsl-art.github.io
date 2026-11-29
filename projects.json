@@ -7,6 +7,47 @@
   ],
   "projects": [
     {
+      "title": "Class Posts",
+      "category": "Social Media",
+      "description": "Class Social media posts - TUTIONS",
+      "cover": "/uploads/social.png",
+      "images": [
+        "/uploads/social.png",
+        "/uploads/social7.png",
+        "/uploads/social6.png"
+      ]
+    },
+    {
+      "title": "Print & Packaging",
+      "category": "Print & Packaging",
+      "description": "Print & Packaging Designs",
+      "cover": "/uploads/pack (5).png",
+      "images": [
+        "/uploads/pack (1).png",
+        "/uploads/pack (2).png",
+        "/uploads/pack (7).png"
+      ]
+    },
+    {
+      "title": "VEHICLE RENTING",
+      "category": "Social Media",
+      "description": "Vehicle sale / renting posts",
+      "cover": "/uploads/social15.png",
+      "images": [
+        "/uploads/social15.png"
+      ]
+    },
+    {
+      "title": "SWARGA EVENT",
+      "category": "Events",
+      "description": "SWARGA EVENT - 2026",
+      "cover": "/uploads/poster (1).png",
+      "images": [
+        "/uploads/poster (1).png",
+        "/uploads/poster (2).png"
+      ]
+    },
+    {
       "title": "Product Marketing",
       "category": "Social Media",
       "description": "Product marketing type posts",
@@ -129,15 +170,6 @@
       "cover": "/uploads/Artboard 1ecolodge.png",
       "images": [
         "/uploads/Artboard 1ecolodge.png"
-      ]
-    },
-    {
-      "title": "VEHICLE RENTING",
-      "category": "Social Media",
-      "description": "Vehicle sale / renting posts",
-      "cover": "/uploads/social15.png",
-      "images": [
-        "/uploads/social15.png"
       ]
     }
   ],
