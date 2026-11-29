@@ -116,6 +116,20 @@
       "images": [
         "/uploads/Artboard 1ecolodge.png"
       ]
+    },
+    {
+      "title": "Product Marketing",
+      "category": "Social Media",
+      "description": "Product marketing type posts",
+      "cover": "/uploads/social9.png",
+      "images": [
+        "/uploads/social9.png",
+        "/uploads/social8.png",
+        "/uploads/social10.png",
+        "/uploads/social11.png",
+        "/uploads/social9.png",
+        "/uploads/social11.png"
+      ]
     }
   ],
   "about": {
