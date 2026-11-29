@@ -8,8 +8,12 @@ content:
     type: file
     path: projects.json
     fields:
-      - name: featured
-        label: Featured Brand Projects (Top Showcase)
+      - name: categories
+        label: Categories (Add or Remove Filter Tabs)
+        type: string
+        list: true
+      - name: projects
+        label: Portfolio Projects (Newest Upload Shows First)
         type: object
         list: true
         fields:
@@ -17,13 +21,8 @@ content:
             label: Project / Client Name
             type: string
           - name: category
-            label: Category
-            type: select
-            options:
-              values:
-                - Branding
-                - Social Media
-                - Print & Packaging
+            label: Category Name (Match one from Categories list above)
+            type: string
           - name: description
             label: Short Project Note
             type: string
@@ -34,32 +33,48 @@ content:
             label: Full Project Slides (Upload Multiple)
             type: image
             list: true
-      - name: collections
-        label: Category Galleries (Social, Posters, Packaging, etc.)
+      - name: about
+        label: About & Studio Info
         type: object
-        list: true
         fields:
-          - name: id
-            label: Folder ID (do not change)
+          - name: heading
+            label: About Section Heading
             type: string
-          - name: title
-            label: Gallery Title
+          - name: lead
+            label: Lead Subtitle
             type: string
-          - name: subtitle
-            label: Subtitle
+          - name: bio
+            label: Who I Am Description
+            type: text
+          - name: stat1_num
+            label: Stat 1 Number (e.g. 5+)
             type: string
-          - name: category
-            label: Filter Tab
-            type: select
-            options:
-              values:
-                - Branding
-                - Social Media
-                - Print & Packaging
-          - name: cover
-            label: Cover Thumbnail Image
-            type: image
-          - name: images
-            label: All Gallery Images
-            type: image
+          - name: stat1_label
+            label: Stat 1 Label
+            type: string
+          - name: stat2_num
+            label: Stat 2 Number (e.g. 30+)
+            type: string
+          - name: stat2_label
+            label: Stat 2 Label
+            type: string
+          - name: stat3_num
+            label: Stat 3 Number (e.g. 100%)
+            type: string
+          - name: stat3_label
+            label: Stat 3 Label
+            type: string
+          - name: timeline
+            label: Background & Experience Timeline
+            type: object
             list: true
+            fields:
+              - name: period
+                label: Year / Badge (e.g. 2024 – Present)
+                type: string
+              - name: role
+                label: Title / Qualification
+                type: string
+              - name: details
+                label: Description
+                type: string
