@@ -60,6 +60,18 @@
       "images": [
         "/uploads/sanka2 (1).png"
       ]
+    },
+    {
+      "title": "MANEL",
+      "category": "Branding",
+      "description": "Full branding for a Luxury flower creations brand MANEL based on Italy",
+      "cover": "/uploads/manel (2).png",
+      "images": [
+        "/uploads/manel (4).png",
+        "/uploads/manel (5).png",
+        "/uploads/manel (6).png",
+        "/uploads/manel (1).png"
+      ]
     }
   ],
   "about": {
