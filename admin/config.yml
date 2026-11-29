@@ -3,46 +3,91 @@ backend:
   repo: zenartzsl-art/zenartzsl-art.github.io
   branch: main
 
-media_folder: "uploads"
-public_folder: "/uploads"
+media_folder: uploads
+public_folder: /uploads
 
 collections:
-  - name: "portfolio"
-    label: "ZENARTZ Portfolio Manager"
+  - name: portfolio
+    label: ZENARTZ Portfolio Manager
     files:
-      - name: "site_data"
-        label: "Projects, Categories & About"
-        file: "projects.json"
+      - name: site_data
+        label: Projects, Categories & About
+        file: projects.json
         fields:
-          - name: "categories"
-            label: "Filter Categories"
-            widget: "list"
-            default: ["Branding", "Social Media", "Events", "Print & Packaging"]
-          - name: "projects"
-            label: "Portfolio Projects (Newest Upload Shows First)"
-            widget: "list"
+          - name: categories
+            label: Filter Categories
+            widget: list
+            default:
+              - Branding
+              - Social Media
+              - Events
+              - Print & Packaging
+          - name: projects
+            label: Portfolio Projects
+            widget: list
             summary: "{{fields.title}} ({{fields.category}})"
             fields:
-              - { name: "title", label: "Project Title", widget: "string" }
-              - { name: "category", label: "Category", widget: "string", hint: "Match one of your Filter Categories above" }
-              - { name: "description", label: "Short Description", widget: "text", required: false }
-              - { name: "cover", label: "Cover Image", widget: "image" }
-              - name: "images", label: "Project Slides", widget: "list", field: { name: "image", label: "Slide Image", widget: "image" }
-          - name: "about"
-            label: "About & Studio Info"
-            widget: "object"
+              - name: title
+                label: Project Title
+                widget: string
+              - name: category
+                label: Category
+                widget: string
+              - name: description
+                label: Short Description
+                widget: text
+                required: false
+              - name: cover
+                label: Cover Image
+                widget: image
+              - name: images
+                label: Project Slides
+                widget: list
+                field:
+                  name: image
+                  label: Slide Image
+                  widget: image
+          - name: about
+            label: About & Studio Info
+            widget: object
             fields:
-              - { name: "heading", label: "Section Heading", widget: "string" }
-              - { name: "lead", label: "Lead Subtitle", widget: "string" }
-              - { name: "bio", label: "Who We Are Bio", widget: "text" }
-              - { name: "stat1_num", label: "Stat 1 Number", widget: "string" }
-              - { name: "stat1_label", label: "Stat 1 Label", widget: "string" }
-              - { name: "stat2_num", label: "Stat 2 Number", widget: "string" }
-              - { name: "stat2_label", label: "Stat 2 Label", widget: "string" }
-              - { name: "stat3_num", label: "Stat 3 Number", widget: "string" }
-              - { name: "stat3_label", label: "Stat 3 Label", widget: "string" }
-              - name: "timeline", label: "Background & Experience", widget: "list", fields: [
-                  { name: "period", label: "Period or Badge", widget: "string" },
-                  { name: "role", label: "Title or Qualification", widget: "string" },
-                  { name: "details", label: "Details", widget: "string" }
-                ]
+              - name: heading
+                label: Section Heading
+                widget: string
+              - name: lead
+                label: Lead Subtitle
+                widget: string
+              - name: bio
+                label: Who We Are Bio
+                widget: text
+              - name: stat1_num
+                label: Stat 1 Number
+                widget: string
+              - name: stat1_label
+                label: Stat 1 Label
+                widget: string
+              - name: stat2_num
+                label: Stat 2 Number
+                widget: string
+              - name: stat2_label
+                label: Stat 2 Label
+                widget: string
+              - name: stat3_num
+                label: Stat 3 Number
+                widget: string
+              - name: stat3_label
+                label: Stat 3 Label
+                widget: string
+              - name: timeline
+                label: Background & Experience
+                widget: list
+                fields:
+                  - name: period
+                    label: Period or Badge
+                    widget: string
+                  - name: role
+                    label: Title or Qualification
+                    widget: string
+                  - name: details
+                    label: Details
+                    widget: string
