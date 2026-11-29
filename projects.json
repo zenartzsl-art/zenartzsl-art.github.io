@@ -95,6 +95,18 @@
         "/uploads/business cards.png",
         "/uploads/Flag Mockup.png"
       ]
+    },
+    {
+      "title": "LOREZA",
+      "category": "Branding",
+      "description": "Full Branding for Loreza Clothing brand",
+      "cover": "/uploads/loreza (6).png",
+      "images": [
+        "/uploads/loreza (1).png",
+        "/uploads/loreza (2).png",
+        "/uploads/loreza (4).png",
+        "/uploads/loreza (5).png"
+      ]
     }
   ],
   "about": {
