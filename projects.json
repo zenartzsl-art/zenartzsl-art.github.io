@@ -5,17 +5,45 @@
     "Events",
     "Print & Packaging"
   ],
-  "projects": [],
+  "projects": [
+    {
+      "title": "MOI Garden Cafe",
+      "category": "Branding",
+      "description": "Full logo design project for MOI Garden Cafe",
+      "cover": "/uploads/1.png",
+      "images": [
+        "/uploads/2.png",
+        "/uploads/3.png",
+        "/uploads/4.png"
+      ]
+    }
+  ],
   "about": {
-    "heading": "",
-    "lead": "",
-    "bio": "",
-    "stat1_num": "",
-    "stat1_label": "",
-    "stat2_num": "",
-    "stat2_label": "",
-    "stat3_num": "",
-    "stat3_label": "",
-    "timeline": []
+    "heading": "Design backed by structure & clarity",
+    "lead": "ZenArtz — Creative Design & Video Studio led by Lithika Ninduwara Perera.",
+    "bio": "We combine clean, geometric visual storytelling with a reliable, deadline-driven workflow. Whether you are launching a new cafe, clothing label, event, or corporate brand, every design is crafted to look sharp across both digital screens and physical print.",
+    "stat1_num": "5+",
+    "stat1_label": "Years Creating",
+    "stat2_num": "100+",
+    "stat2_label": "Brands & Clients",
+    "stat3_num": "100%",
+    "stat3_label": "Custom Vector Work",
+    "timeline": [
+      {
+        "period": "2024 – Present",
+        "role": "Founder & Lead Designer — ZenArtz",
+        "details": "Full-time freelance brand identity, logo design, packaging, and video editing studio."
+      },
+      {
+        "period": "Experience",
+        "role": "Graphic Designer & Videographer — Easy Ever Real Estate",
+        "details": "Managed visual marketing, promotional video production, and social media branding."
+      },
+      {
+        "period": "Education",
+        "role": "Higher Diploma in Computing & Software Engineering",
+        "details": "ICBT Campus — Affiliated with Cardiff Metropolitan University (Merit)."
+      }
+    ]
   }
 }
