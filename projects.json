@@ -7,6 +7,20 @@
   ],
   "projects": [
     {
+      "title": "Product Marketing",
+      "category": "Social Media",
+      "description": "Product marketing type posts",
+      "cover": "/uploads/social9.png",
+      "images": [
+        "/uploads/social9.png",
+        "/uploads/social8.png",
+        "/uploads/social10.png",
+        "/uploads/social11.png",
+        "/uploads/social9.png",
+        "/uploads/social11.png"
+      ]
+    },
+    {
       "title": "SANKA BOYS",
       "category": "Branding",
       "description": "Logo badge design for a KAWADI team - SANKA BOYS",
@@ -118,17 +132,12 @@
       ]
     },
     {
-      "title": "Product Marketing",
+      "title": "VEHICLE RENTING",
       "category": "Social Media",
-      "description": "Product marketing type posts",
-      "cover": "/uploads/social9.png",
+      "description": "Vehicle sale / renting posts",
+      "cover": "/uploads/social15.png",
       "images": [
-        "/uploads/social9.png",
-        "/uploads/social8.png",
-        "/uploads/social10.png",
-        "/uploads/social11.png",
-        "/uploads/social9.png",
-        "/uploads/social11.png"
+        "/uploads/social15.png"
       ]
     }
   ],
