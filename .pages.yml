@@ -1,0 +1,65 @@
+media:
+  input: uploads
+  output: /uploads
+
+content:
+  - name: portfolio
+    label: Portfolio Manager
+    type: file
+    path: projects.json
+    fields:
+      - name: featured
+        label: Featured Brand Projects (Top Showcase)
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Project / Client Name
+            type: string
+          - name: category
+            label: Category
+            type: select
+            options:
+              values:
+                - Branding
+                - Social Media
+                - Print & Packaging
+          - name: description
+            label: Short Project Note
+            type: string
+          - name: cover
+            label: Cover Thumbnail Image
+            type: image
+          - name: images
+            label: Full Project Slides (Upload Multiple)
+            type: image
+            list: true
+      - name: collections
+        label: Category Galleries (Social, Posters, Packaging, etc.)
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: Folder ID (do not change)
+            type: string
+          - name: title
+            label: Gallery Title
+            type: string
+          - name: subtitle
+            label: Subtitle
+            type: string
+          - name: category
+            label: Filter Tab
+            type: select
+            options:
+              values:
+                - Branding
+                - Social Media
+                - Print & Packaging
+          - name: cover
+            label: Cover Thumbnail Image
+            type: image
+          - name: images
+            label: All Gallery Images
+            type: image
+            list: true
