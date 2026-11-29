@@ -84,6 +84,17 @@
         "/uploads/Artboard 4cal.png",
         "/uploads/Artboard 5cal.png"
       ]
+    },
+    {
+      "title": "OGZA CLOTHING",
+      "category": "Branding",
+      "description": "Full branding for clothing brand mainly for men - OGZA CLOTHING",
+      "cover": "/uploads/3D Logo.png",
+      "images": [
+        "/uploads/Artboard 1ogza.png",
+        "/uploads/business cards.png",
+        "/uploads/Flag Mockup.png"
+      ]
     }
   ],
   "about": {
