@@ -7,6 +7,15 @@
   ],
   "projects": [
     {
+      "title": "SANKA BOYS",
+      "category": "Branding",
+      "description": "Logo badge design for a KAWADI team - SANKA BOYS",
+      "cover": "/uploads/sanka1_optimized.png",
+      "images": [
+        "/uploads/sanka2 (1).png"
+      ]
+    },
+    {
       "title": "MOI Garden Cafe",
       "category": "Branding",
       "description": "Full logo design project for MOI Garden Cafe",
@@ -53,15 +62,6 @@
       ]
     },
     {
-      "title": "SANKA BOYS",
-      "category": "Branding",
-      "description": "Logo badge design for a KAWADI team - SANKA BOYS",
-      "cover": "/uploads/sanka1_optimized.png",
-      "images": [
-        "/uploads/sanka2 (1).png"
-      ]
-    },
-    {
       "title": "MANEL",
       "category": "Branding",
       "description": "Full branding for a Luxury flower creations brand MANEL based on Italy",
@@ -71,6 +71,18 @@
         "/uploads/manel (5).png",
         "/uploads/manel (6).png",
         "/uploads/manel (1).png"
+      ]
+    },
+    {
+      "title": "CALVIRO",
+      "category": "Branding",
+      "description": "Full branding for a ladies / unisex clothing brand - CALVIRO",
+      "cover": "/uploads/Artboard 1cal.png",
+      "images": [
+        "/uploads/Artboard 2cal.png",
+        "/uploads/Artboard 3cal.png",
+        "/uploads/Artboard 4cal.png",
+        "/uploads/Artboard 5cal.png"
       ]
     }
   ],
