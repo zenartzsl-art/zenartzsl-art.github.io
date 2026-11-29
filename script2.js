@@ -1,5 +1,7 @@
 let allProjects = [];
 let activeCategory = 'All';
+let isExpanded = false;
+const INITIAL_LIMIT = 6;
 
 function fixPath(path) {
     if (!path) return '';
@@ -37,25 +39,42 @@ function renderCategoryTabs(categories) {
             filterBar.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
             btn.classList.add('active');
             activeCategory = btn.dataset.filter;
+            isExpanded = false;
             renderProjects(activeCategory);
         });
     });
+}
+
+function getFilteredProjects(category) {
+    return category === 'All'
+        ? allProjects
+        : allProjects.filter(p => (p.category || '').toLowerCase() === category.toLowerCase());
 }
 
 function renderProjects(selectedCategory) {
     const grid = document.getElementById('projectsGrid');
     if (!grid) return;
 
-    const filtered = selectedCategory === 'All'
-        ? allProjects
-        : allProjects.filter(p => (p.category || '').toLowerCase() === selectedCategory.toLowerCase());
+    const filtered = getFilteredProjects(selectedCategory);
+
+    // Ensure Load More button container exists right below the grid
+    let btnWrap = document.getElementById('loadMoreWrap');
+    if (!btnWrap) {
+        btnWrap = document.createElement('div');
+        btnWrap.id = 'loadMoreWrap';
+        btnWrap.className = 'load-more-wrap';
+        grid.insertAdjacentElement('afterend', btnWrap);
+    }
 
     if (filtered.length === 0) {
-        grid.innerHTML = `<p class="empty-msg">No projects in "${selectedCategory}" yet. Add them via Pages CMS.</p>`;
+        grid.innerHTML = `<p class="empty-msg">No projects in "${selectedCategory}" yet. Add them via Admin.</p>`;
+        btnWrap.innerHTML = '';
         return;
     }
 
-    grid.innerHTML = filtered.map((project, index) => {
+    const visibleProjects = isExpanded ? filtered : filtered.slice(0, INITIAL_LIMIT);
+
+    grid.innerHTML = visibleProjects.map((project, index) => {
         const slides = Array.isArray(project.images) ? project.images.length : 1;
         const cover = fixPath(project.cover || (project.images && project.images[0]));
 
@@ -76,6 +95,27 @@ function renderProjects(selectedCategory) {
             </article>
         `;
     }).join('');
+
+    if (filtered.length > INITIAL_LIMIT) {
+        const remaining = filtered.length - INITIAL_LIMIT;
+        btnWrap.innerHTML = `
+            <button type="button" class="btn-secondary load-more-btn" onclick="toggleProjectsExpand()">
+                ${isExpanded ? 'Show Less ↑' : `Show More Projects (+${remaining}) ↓`}
+            </button>
+        `;
+    } else {
+        btnWrap.innerHTML = '';
+    }
+}
+
+function toggleProjectsExpand() {
+    isExpanded = !isExpanded;
+    renderProjects(activeCategory);
+
+    if (!isExpanded) {
+        const workSection = document.getElementById('work');
+        if (workSection) workSection.scrollIntoView({ behavior: 'smooth' });
+    }
 }
 
 function renderAboutSection(about) {
@@ -117,10 +157,7 @@ function renderAboutSection(about) {
 }
 
 function openProjectModal(index) {
-    const list = activeCategory === 'All'
-        ? allProjects
-        : allProjects.filter(p => (p.category || '').toLowerCase() === activeCategory.toLowerCase());
-
+    const list = getFilteredProjects(activeCategory);
     const project = list[index];
     if (!project) return;
 
