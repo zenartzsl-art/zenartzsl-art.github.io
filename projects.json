@@ -16,6 +16,17 @@
         "/uploads/3.png",
         "/uploads/4.png"
       ]
+    },
+    {
+      "title": "APEX GLOBAL SOLUTIONS",
+      "category": "Branding",
+      "description": "Full branding project for event management brand - APEX GLOBAL SOLUTIONS",
+      "cover": "/uploads/4.png",
+      "images": [
+        "/uploads/2.png",
+        "/uploads/3.png",
+        "/uploads/5.png"
+      ]
     }
   ],
   "about": {
