@@ -39,6 +39,18 @@
         "/uploads/4.png",
         "/uploads/5.png"
       ]
+    },
+    {
+      "title": "YOUNGROMA",
+      "category": "Branding",
+      "description": "Full branding for social media content agency - YOUNGROMA",
+      "cover": "/uploads/y1 (1).png",
+      "images": [
+        "/uploads/y1 (3).png",
+        "/uploads/y1 (4).png",
+        "/uploads/y1 (5).png",
+        "/uploads/y1 (6).png"
+      ]
     }
   ],
   "about": {
