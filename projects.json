@@ -5,66 +5,17 @@
     "Events",
     "Print & Packaging"
   ],
-  "projects": [
-    {
-      "title": "MOI GARDEN CAFE",
-      "category": "Branding",
-      "description": "Warm cafe brand identity, signage, and packaging visuals.",
-      "cover": "/uploads/3-1.png"
-    },
-    {
-      "title": "GALLERY 26 CLOTHING",
-      "category": "Branding",
-      "description": "Modern apparel label logo and brand mockups.",
-      "cover": "latest/G26/5.png",
-      "images": [
-        "latest/G26/1.png",
-        "latest/G26/2.png",
-        "latest/G26/3.png",
-        "latest/G26/4.png",
-        "latest/G26/5.png"
-      ]
-    },
-    {
-      "title": "YOUNGROMA",
-      "category": "Branding",
-      "description": "Complete brand identity and logo presentation.",
-      "cover": "latest/youngroma/5.png",
-      "images": [
-        "latest/youngroma/1.png",
-        "latest/youngroma/2.png",
-        "latest/youngroma/3.png",
-        "latest/youngroma/4.png",
-        "latest/youngroma/5.png"
-      ]
-    }
-  ],
+  "projects": [],
   "about": {
-    "heading": "Design backed by structure & clarity",
-    "lead": "ZenArtz — Creative Design & Video Studio led by Lithika Ninduwara Perera.",
-    "bio": "We combine clean, geometric visual storytelling with a reliable, deadline-driven workflow. Whether you are launching a new cafe, clothing label, event, or corporate brand, every design is crafted to look sharp across both digital screens and physical print.",
-    "stat1_num": "5+",
-    "stat1_label": "Years Creating",
-    "stat2_num": "30+",
-    "stat2_label": "Brands & Clients",
-    "stat3_num": "100%",
-    "stat3_label": "Custom Vector Work",
-    "timeline": [
-      {
-        "period": "2024 – Present",
-        "role": "Founder & Lead Designer — ZenArtz",
-        "details": "Full-time freelance brand identity, logo design, packaging, and video editing studio."
-      },
-      {
-        "period": "Education",
-        "role": "Higher Diploma in Computing & Software Engineering",
-        "details": "ICBT Campus — Affiliated with Cardiff Metropolitan University (Merit)."
-      },
-      {
-        "period": "Experience",
-        "role": "Graphic Designer & Videographer — Easy Ever Real Estate",
-        "details": "Managed visual marketing, promotional video production, and social media branding."
-      }
-    ]
+    "heading": "",
+    "lead": "",
+    "bio": "",
+    "stat1_num": "",
+    "stat1_label": "",
+    "stat2_num": "",
+    "stat2_label": "",
+    "stat3_num": "",
+    "stat3_label": "",
+    "timeline": []
   }
 }
