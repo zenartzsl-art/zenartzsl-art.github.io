@@ -3,145 +3,113 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ZENARTZ | Creative Design & Video Studio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <title>ZENARTZ | Creative Design &amp; Video Studio</title>
     <link rel="stylesheet" href="style2.css">
 </head>
 <body>
-    <div class="ambient-bg"></div>
-
-    <!-- Navigation -->
     <nav>
         <div class="nav-inner">
             <a href="#" class="nav-brand">
-                <img src="logo.png" alt="ZENARTZ Logo" class="nav-logo" width="36" height="36">
+                <img src="logo.png" alt="ZENARTZ" class="nav-logo" width="34" height="34">
                 <span class="brand-name">ZENARTZ</span>
             </a>
 
-            <div class="menu-toggle" id="mobile-menu">
+            <button class="menu-toggle" id="mobile-menu" aria-label="Menu">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
-            </div>
+            </button>
 
             <ul class="nav-links" id="nav-links">
-                <li><a href="#work" class="nav-item">Our Work</a></li>
+                <li><a href="#work" class="nav-item">Work</a></li>
                 <li><a href="#video-edits" class="nav-item">Video Edits</a></li>
-                <li><a href="#about" class="nav-item">About Studio</a></li>
+                <li><a href="#about" class="nav-item">About</a></li>
                 <li><a href="#contact" class="nav-item contact-btn">Start a Project</a></li>
             </ul>
         </div>
     </nav>
 
-    <main class="page-wrapper">
-        <!-- Hero Section (ZENARTZ Primary Focus) -->
+    <main>
         <header class="hero container">
             <div class="hero-grid">
-                <div class="hero-content reveal">
-                    <div class="status-badge">
-                        <span class="pulse-dot"></span> Available for Freelance & Retainers
-                    </div>
-                    <h1><span class="brand-hero">ZENARTZ</span><br>Visual Identity &amp; Creative Studio.</h1>
-                    <p class="founder-tag">Founded by <strong>Lithika Ninduwara Perera</strong> • Brand Designer &amp; Video Editor</p>
-                    <p class="hero-bio">
-                        5+ years of experience crafting high-impact logos, brand systems, social media campaigns, event graphics, packaging, and dynamic video edits.
-                    </p>
+                <div class="hero-content">
+                    <div class="status-badge"><span class="pulse-dot"></span> Available for Projects</div>
+                    <h1><span class="brand-hero">ZENARTZ</span><br>Brand Identity &amp; Visual Studio.</h1>
+                    <p class="founder-tag">By <strong>Lithika Ninduwara Perera</strong> • Graphic Designer &amp; Video Editor</p>
+                    <p class="hero-bio">Crafting clean logos, brand identities, social media campaigns, event visuals, packaging, and video edits.</p>
 
                     <div class="hero-actions">
-                        <a href="#work" class="btn-primary">Explore Portfolio</a>
-                        <a href="https://wa.me/94755981229?text=Hi%20ZenArtz!%20I%20visited%20your%20portfolio%20and%20would%20love%20to%20discuss%20a%20project." target="_blank" rel="noopener" class="btn-secondary">Chat on WhatsApp</a>
+                        <a href="#work" class="btn-primary">View Portfolio</a>
+                        <a href="https://wa.me/94755981229?text=Hi%20ZenArtz!%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" class="btn-secondary">WhatsApp Us</a>
                     </div>
 
-                    <div class="tools-strip">
-                        <span class="tools-label">Studio Toolkit</span>
-                        <div class="tools-list">
-                            <div class="tool-pill"><img src="icons/illustrator.png" alt="" width="18" height="18"> Illustrator</div>
-                            <div class="tool-pill"><img src="icons/photoshop.png" alt="" width="18" height="18"> Photoshop</div>
-                            <div class="tool-pill"><img src="icons/premiere.png" alt="" width="18" height="18"> Premiere Pro</div>
-                            <div class="tool-pill"><img src="icons/aftereffects.png" alt="" width="18" height="18"> After Effects</div>
-                            <div class="tool-pill"><img src="icons/capcut.png" alt="" width="18" height="18"> CapCut</div>
-                        </div>
+                    <div class="tools-list">
+                        <span class="tool-pill"><img src="icons/illustrator.png" alt="" width="16" height="16"> Illustrator</span>
+                        <span class="tool-pill"><img src="icons/photoshop.png" alt="" width="16" height="16"> Photoshop</span>
+                        <span class="tool-pill"><img src="icons/premiere.png" alt="" width="16" height="16"> Premiere Pro</span>
+                        <span class="tool-pill"><img src="icons/aftereffects.png" alt="" width="16" height="16"> After Effects</span>
+                        <span class="tool-pill"><img src="icons/capcut.png" alt="" width="16" height="16"> CapCut</span>
                     </div>
                 </div>
 
-                <div class="hero-visual reveal">
-                    <div class="portrait-card">
-                        <img src="me.png" alt="Lithika Ninduwara Perera - Founder of ZenArtz" class="portrait-img" fetchpriority="high">
-                        <div class="portrait-caption">
-                            <strong>ZENARTZ STUDIO</strong>
-                            <span>Ninduwara Perera — Creative Lead</span>
-                        </div>
+                <div class="portrait-card">
+                    <img src="me.png" alt="ZENARTZ Creative Lead" class="portrait-img" fetchpriority="high">
+                    <div class="portrait-caption">
+                        <strong>ZENARTZ STUDIO</strong>
+                        <span>Ninduwara Perera</span>
                     </div>
                 </div>
             </div>
         </header>
 
-        <!-- Dynamic Categorized Work Section -->
         <section class="container section-block" id="work">
-            <div class="section-header reveal">
+            <div class="section-header">
                 <div>
-                    <span class="section-tag">PORTFOLIO SHOWCASE</span>
-                    <h2>Selected Studio Work</h2>
-                    <p class="section-sub">Filter by category or click any project to view full presentation slides.</p>
+                    <span class="section-tag">PORTFOLIO</span>
+                    <h2>Selected Work</h2>
                 </div>
-
-                <!-- Dynamic Category Tabs from CMS -->
                 <div class="filter-bar" id="filterBar"></div>
             </div>
 
             <div class="portfolio-grid" id="projectsGrid">
-                <p class="loading-text">Loading projects...</p>
+                <p class="empty-msg">Loading portfolio...</p>
             </div>
         </section>
 
-        <!-- Embedded TimeLiners Video Portfolio Window -->
         <section class="container section-block" id="video-edits">
-            <div class="section-header reveal">
+            <div class="section-header">
                 <div>
-                    <span class="section-tag">MOTION &amp; VIDEO PRODUCTION</span>
+                    <span class="section-tag">VIDEO PRODUCTION</span>
                     <h2>Video Editing Portfolio</h2>
-                    <p class="section-sub">Browse commercial edits, reels, and motion graphics live via TimeLiners.</p>
                 </div>
                 <a href="https://timeliners.lk/zenartz" target="_blank" rel="noopener" class="btn-secondary">Open Fullscreen ↗</a>
             </div>
 
-            <div class="embed-window reveal">
+            <div class="embed-window">
                 <div class="window-topbar">
-                    <div class="window-dots">
-                        <span></span><span></span><span></span>
-                    </div>
-                    <div class="window-url">https://timeliners.lk/zenartz</div>
-                    <a href="https://timeliners.lk/zenartz" target="_blank" rel="noopener" class="window-ext">Visit Site ↗</a>
+                    <div class="window-dots"><span></span><span></span><span></span></div>
+                    <div class="window-url">timeliners.lk/zenartz</div>
+                    <a href="https://timeliners.lk/zenartz" target="_blank" rel="noopener" class="window-ext">Visit ↗</a>
                 </div>
                 <div class="iframe-wrap">
-                    <iframe 
-                        src="https://timeliners.lk/zenartz" 
-                        title="ZenArtz Video Editing Portfolio on TimeLiners"
-                        loading="lazy"
-                        referrerpolicy="no-referrer-when-downgrade">
-                    </iframe>
+                    <iframe src="https://timeliners.lk/zenartz" title="ZENARTZ Video Portfolio" loading="lazy"></iframe>
                 </div>
             </div>
         </section>
 
-        <!-- CMS-Editable About Section -->
         <section class="container section-block" id="about">
-            <div class="section-header reveal">
+            <div class="section-header">
                 <div>
-                    <span class="section-tag">ABOUT ZENARTZ</span>
-                    <h2 id="aboutHeading">Design backed by structure &amp; clarity</h2>
+                    <span class="section-tag">ABOUT</span>
+                    <h2 id="aboutHeading">About ZENARTZ</h2>
                 </div>
             </div>
 
-            <div class="about-grid reveal">
+            <div class="about-grid">
                 <div class="studio-card">
                     <h3>Who We Are</h3>
-                    <p class="card-lead" id="aboutLead">ZenArtz — Creative Design &amp; Video Studio led by Lithika Ninduwara Perera.</p>
-                    <p class="card-text" id="aboutBio">
-                        We combine clean, geometric visual storytelling with a reliable, deadline-driven workflow.
-                    </p>
+                    <p class="card-lead" id="aboutLead"></p>
+                    <p class="card-text" id="aboutBio"></p>
                     <div class="stats-row" id="aboutStats"></div>
                 </div>
 
@@ -152,13 +120,12 @@
             </div>
         </section>
 
-        <!-- Footer with Bottom Space -->
-        <footer id="contact" class="container reveal">
+        <footer id="contact" class="container">
             <div class="cta-banner">
                 <div class="cta-text">
-                    <span class="section-tag">START A PROJECT</span>
-                    <h2>Ready to elevate your brand with ZENARTZ?</h2>
-                    <p>Send a message on WhatsApp or email with your project brief, and get a clear timeline and package quote.</p>
+                    <span class="section-tag">CONTACT</span>
+                    <h2>Start a project with ZENARTZ</h2>
+                    <p>Message on WhatsApp or email with your requirements for a quick quote and timeline.</p>
                 </div>
                 <div class="cta-buttons">
                     <a href="https://wa.me/94755981229?text=Hi%20ZenArtz!%20I'd%20like%20to%20start%20a%20project." target="_blank" rel="noopener" class="btn-primary">WhatsApp: +94 75 598 1229</a>
@@ -168,25 +135,24 @@
 
             <div class="footer-bottom">
                 <div class="footer-brand">
-                    <img src="logo.png" alt="ZENARTZ" class="nav-logo" width="30" height="30">
-                    <span><strong>ZENARTZ</strong> © 2026 • By Ninduwara Perera</span>
+                    <img src="logo.png" alt="ZENARTZ" class="nav-logo" width="28" height="28">
+                    <span><strong>ZENARTZ</strong> © 2026</span>
                 </div>
                 <div class="footer-socials">
                     <a href="https://timeliners.lk/zenartz" target="_blank" rel="noopener">TimeLiners</a>
-                    <a href="https://www.tiktok.com/@zen.artz" target="_blank" rel="noopener">TikTok (@zen.artz)</a>
+                    <a href="https://www.tiktok.com/@zen.artz" target="_blank" rel="noopener">TikTok</a>
                 </div>
             </div>
         </footer>
     </main>
 
-    <!-- Project Modal -->
     <div id="projectPopup" class="modal">
         <div class="modal-backdrop" onclick="closePopup()"></div>
         <div class="modal-shell">
             <div class="modal-header">
                 <div>
-                    <span id="modalCategory" class="modal-tag">BRANDING</span>
-                    <h3 id="modalTitle">Project Title</h3>
+                    <span id="modalCategory" class="modal-tag"></span>
+                    <h3 id="modalTitle"></h3>
                     <p id="modalDesc" class="modal-subtitle"></p>
                 </div>
                 <button class="close-btn" onclick="closePopup()" aria-label="Close">&times;</button>
@@ -195,6 +161,6 @@
         </div>
     </div>
 
-    <script src="script2.js"></script>
+    <script src="script2.js" defer></script>
 </body>
 </html>
