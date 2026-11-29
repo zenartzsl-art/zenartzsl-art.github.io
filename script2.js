@@ -1,5 +1,5 @@
-let allFeaturedProjects = [];
-let allCollections = [];
+let allProjects = [];
+let activeCategory = 'All';
 
 function fixPath(path) {
     if (!path) return '';
@@ -12,31 +12,60 @@ async function loadPortfolioData() {
         if (!response.ok) throw new Error('Could not load projects.json');
         const data = await response.json();
 
-        // Reverse featured list so newly added items in Pages CMS appear FIRST at the top
-        allFeaturedProjects = (data.featured || []).slice().reverse();
-        allCollections = data.collections || [];
+        // Reverse projects so newest upload in Pages CMS appears FIRST at the top
+        allProjects = (data.projects || []).slice().reverse();
 
-        renderFeaturedProjects('All');
-        renderCollections();
+        // Build category filter tabs dynamically from CMS categories list
+        const categories = data.categories || ['Branding', 'Social Media', 'Events', 'Print & Packaging'];
+        renderCategoryTabs(categories);
+        renderProjects('All');
+
+        // Render CMS-editable About section
+        if (data.about) {
+            renderAboutSection(data.about);
+        }
     } catch (error) {
         console.error('Portfolio load error:', error);
-        const grid = document.getElementById('featuredGrid');
+        const grid = document.getElementById('projectsGrid');
         if (grid) {
             grid.innerHTML = '<p class="loading-text">Unable to load projects right now. Please refresh the page.</p>';
         }
     }
 }
 
-function renderFeaturedProjects(selectedCategory) {
-    const grid = document.getElementById('featuredGrid');
+function renderCategoryTabs(categories) {
+    const filterBar = document.getElementById('filterBar');
+    if (!filterBar) return;
+
+    const tabs = ['All', ...categories];
+    filterBar.innerHTML = tabs.map(cat => `
+        <button class="filter-btn ${cat === 'All' ? 'active' : ''}" data-filter="${cat}">
+            ${cat}
+        </button>
+    `).join('');
+
+    filterBar.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+            filterBar.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            activeCategory = btn.dataset.filter;
+            renderProjects(activeCategory);
+        });
+    });
+}
+
+function renderProjects(selectedCategory) {
+    const grid = document.getElementById('projectsGrid');
     if (!grid) return;
 
     const filtered = selectedCategory === 'All'
-        ? allFeaturedProjects
-        : allFeaturedProjects.filter(item => item.category === selectedCategory);
+        ? allProjects
+        : allProjects.filter(item =>
+            (item.category || '').toLowerCase() === selectedCategory.toLowerCase()
+        );
 
     if (filtered.length === 0) {
-        grid.innerHTML = '<p class="loading-text">No projects in this category yet.</p>';
+        grid.innerHTML = `<p class="loading-text">No projects added under "${selectedCategory}" yet.</p>`;
         return;
     }
 
@@ -45,7 +74,7 @@ function renderFeaturedProjects(selectedCategory) {
         const coverImg = fixPath(project.cover || (project.images && project.images[0]));
 
         return `
-            <article class="project-card" onclick="openProjectModal(${index}, '${selectedCategory}')">
+            <article class="project-card" onclick="openProjectModal(${index})">
                 <div class="card-thumb-wrap">
                     <img src="${coverImg}" alt="${project.title}" class="card-thumb" loading="lazy" decoding="async">
                 </div>
@@ -55,38 +84,59 @@ function renderFeaturedProjects(selectedCategory) {
                         <span class="slide-count">${slideCount} ${slideCount === 1 ? 'Slide' : 'Slides'}</span>
                     </div>
                     <h3>${project.title}</h3>
-                    <p>${project.description || 'Brand identity and visual presentation.'}</p>
-                    <span class="card-cta">View Case Study →</span>
+                    <p>${project.description || 'Visual presentation and design showcase.'}</p>
+                    <span class="card-cta">View Project →</span>
                 </div>
             </article>
         `;
     }).join('');
 }
 
-function renderCollections() {
-    const grid = document.getElementById('collectionsGrid');
-    if (!grid) return;
+function renderAboutSection(about) {
+    const headingEl = document.getElementById('aboutHeading');
+    const leadEl = document.getElementById('aboutLead');
+    const bioEl = document.getElementById('aboutBio');
+    const statsEl = document.getElementById('aboutStats');
+    const timelineEl = document.getElementById('aboutTimeline');
 
-    grid.innerHTML = allCollections.map((col, index) => {
-        const count = Array.isArray(col.images) ? col.images.length : 0;
-        const coverImg = fixPath(col.cover || (col.images && col.images[0]));
+    if (headingEl && about.heading) headingEl.textContent = about.heading;
+    if (leadEl && about.lead) leadEl.textContent = about.lead;
+    if (bioEl && about.bio) bioEl.textContent = about.bio;
 
-        return `
-            <article class="collection-card" onclick="openCollectionModal(${index})">
-                <img src="${coverImg}" alt="${col.title}" class="collection-thumb" loading="lazy" decoding="async">
-                <div class="collection-info">
-                    <h3>${col.title}</h3>
-                    <p>${col.subtitle || ''} • ${count} items</p>
-                </div>
-            </article>
+    if (statsEl) {
+        statsEl.innerHTML = `
+            <div class="stat-box">
+                <strong>${about.stat1_num || '5+'}</strong>
+                <span>${about.stat1_label || 'Years Creating'}</span>
+            </div>
+            <div class="stat-box">
+                <strong>${about.stat2_num || '30+'}</strong>
+                <span>${about.stat2_label || 'Brands & Clients'}</span>
+            </div>
+            <div class="stat-box">
+                <strong>${about.stat3_num || '100%'}</strong>
+                <span>${about.stat3_label || 'Custom Vector Work'}</span>
+            </div>
         `;
-    }).join('');
+    }
+
+    if (timelineEl && Array.isArray(about.timeline)) {
+        timelineEl.innerHTML = about.timeline.map(item => `
+            <div class="timeline-item">
+                <span class="t-badge">${item.period || ''}</span>
+                <h4>${item.role || ''}</h4>
+                <p>${item.details || ''}</p>
+            </div>
+        `).join('');
+    }
 }
 
-function openProjectModal(index, selectedCategory) {
-    const list = selectedCategory === 'All'
-        ? allFeaturedProjects
-        : allFeaturedProjects.filter(item => item.category === selectedCategory);
+function openProjectModal(index) {
+    const list = activeCategory === 'All'
+        ? allProjects
+        : allProjects.filter(item =>
+            (item.category || '').toLowerCase() === activeCategory.toLowerCase()
+        );
 
     const project = list[index];
     if (!project) return;
@@ -95,23 +145,12 @@ function openProjectModal(index, selectedCategory) {
         ? project.images
         : [project.cover];
 
-    showModal(project.title, project.category || 'Featured Project', project.description || '', images);
-}
-
-function openCollectionModal(index) {
-    const col = allCollections[index];
-    if (!col) return;
-
-    showModal(col.title, col.category || 'Design Archive', col.subtitle || '', col.images || []);
-}
-
-function showModal(title, category, description, images) {
     const modal = document.getElementById('projectPopup');
     const gallery = document.getElementById('modalGallery');
 
-    document.getElementById('modalTitle').innerText = title;
-    document.getElementById('modalCategory').innerText = category;
-    document.getElementById('modalDesc').innerText = description;
+    document.getElementById('modalTitle').innerText = project.title;
+    document.getElementById('modalCategory').innerText = project.category || 'Project';
+    document.getElementById('modalDesc').innerText = project.description || '';
 
     gallery.innerHTML = '';
     images.forEach(src => {
@@ -119,7 +158,7 @@ function showModal(title, category, description, images) {
         if (!cleanSrc) return;
         const img = document.createElement('img');
         img.src = cleanSrc;
-        img.alt = title;
+        img.alt = project.title;
         img.loading = 'lazy';
         img.decoding = 'async';
         gallery.appendChild(img);
@@ -141,15 +180,6 @@ function closePopup() {
 
 document.addEventListener('DOMContentLoaded', () => {
     loadPortfolioData();
-
-    const filterButtons = document.querySelectorAll('.filter-btn');
-    filterButtons.forEach(btn => {
-        btn.addEventListener('click', () => {
-            filterButtons.forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
-            renderFeaturedProjects(btn.dataset.filter);
-        });
-    });
 
     const mobileMenu = document.getElementById('mobile-menu');
     const navLinks = document.getElementById('nav-links');
