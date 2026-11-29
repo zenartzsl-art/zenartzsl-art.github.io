@@ -107,6 +107,15 @@
         "/uploads/loreza (4).png",
         "/uploads/loreza (5).png"
       ]
+    },
+    {
+      "title": "ECO LODGE",
+      "category": "Branding",
+      "description": "Print Logo design for ECO LODGE hotel",
+      "cover": "/uploads/Artboard 1ecolodge.png",
+      "images": [
+        "/uploads/Artboard 1ecolodge.png"
+      ]
     }
   ],
   "about": {
