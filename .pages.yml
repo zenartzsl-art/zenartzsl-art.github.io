@@ -4,77 +4,77 @@ media:
 
 content:
   - name: portfolio
-    label: Portfolio Manager
+    label: "Portfolio Manager"
     type: file
     path: projects.json
     fields:
       - name: categories
-        label: Categories (Add or Remove Filter Tabs)
+        label: "Categories"
         type: string
         list: true
       - name: projects
-        label: Portfolio Projects (Newest Upload Shows First)
+        label: "Portfolio Projects"
         type: object
         list: true
         fields:
           - name: title
-            label: Project / Client Name
+            label: "Project Title"
             type: string
           - name: category
-            label: Category Name (Match one from Categories list above)
+            label: "Category"
             type: string
           - name: description
-            label: Short Project Note
+            label: "Short Description"
             type: string
           - name: cover
-            label: Cover Thumbnail Image
+            label: "Cover Image"
             type: image
           - name: images
-            label: Full Project Slides (Upload Multiple)
+            label: "Project Slides"
             type: image
             list: true
       - name: about
-        label: About & Studio Info
+        label: "About and Studio Info"
         type: object
         fields:
           - name: heading
-            label: About Section Heading
+            label: "Section Heading"
             type: string
           - name: lead
-            label: Lead Subtitle
+            label: "Lead Subtitle"
             type: string
           - name: bio
-            label: Who I Am Description
+            label: "Who We Are Bio"
             type: text
           - name: stat1_num
-            label: Stat 1 Number (e.g. 5+)
+            label: "Stat 1 Number"
             type: string
           - name: stat1_label
-            label: Stat 1 Label
+            label: "Stat 1 Label"
             type: string
           - name: stat2_num
-            label: Stat 2 Number (e.g. 30+)
+            label: "Stat 2 Number"
             type: string
           - name: stat2_label
-            label: Stat 2 Label
+            label: "Stat 2 Label"
             type: string
           - name: stat3_num
-            label: Stat 3 Number (e.g. 100%)
+            label: "Stat 3 Number"
             type: string
           - name: stat3_label
-            label: Stat 3 Label
+            label: "Stat 3 Label"
             type: string
           - name: timeline
-            label: Background & Experience Timeline
+            label: "Background and Experience"
             type: object
             list: true
             fields:
               - name: period
-                label: Year / Badge (e.g. 2024 – Present)
+                label: "Period or Badge"
                 type: string
               - name: role
-                label: Title / Qualification
+                label: "Title or Qualification"
                 type: string
               - name: details
-                label: Description
+                label: "Details"
                 type: string
