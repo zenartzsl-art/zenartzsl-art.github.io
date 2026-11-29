@@ -4,20 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ninduwara Perera | ZenArtz Creative Studio</title>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style2.css">
 </head>
 <body>
-    <!-- Ambient Background -->
-    <div class="ambient-bg">
-        <div class="glow-orb orb-1"></div>
-        <div class="glow-orb orb-2"></div>
-    </div>
+    <!-- Lightweight Radial Glow (Zero GPU Lag) -->
+    <div class="ambient-bg"></div>
 
     <!-- Navigation -->
     <nav>
         <a href="#" class="nav-brand">
-            <img src="logo.png" alt="ZenArtz Logo" class="nav-logo">
+            <img src="logo.png" alt="ZenArtz Logo" class="nav-logo" width="36" height="36">
             <span class="brand-name">ZenArtz</span>
         </a>
 
@@ -29,17 +28,17 @@
 
         <ul class="nav-links" id="nav-links">
             <li><a href="#featured" class="nav-item">Featured Work</a></li>
+            <li><a href="#video-edits" class="nav-item">Video Edits</a></li>
             <li><a href="#collections" class="nav-item">Collections</a></li>
-            <li><a href="https://timeliners.lk/zenartz" target="_blank" class="nav-item">Video Edits ↗</a></li>
             <li><a href="#about" class="nav-item">About</a></li>
             <li><a href="#contact" class="nav-item contact-btn">Start a Project</a></li>
         </ul>
     </nav>
 
-    <!-- Welcoming Hero Section -->
+    <!-- Hero Section -->
     <header class="hero container">
         <div class="hero-grid">
-            <div class="hero-content reveal fade-up">
+            <div class="hero-content reveal">
                 <div class="status-badge">
                     <span class="pulse-dot"></span> Available for Freelance & Retainers
                 </div>
@@ -50,25 +49,24 @@
 
                 <div class="hero-actions">
                     <a href="#featured" class="btn-primary">Explore My Work</a>
-                    <a href="https://wa.me/94755981229?text=Hi%20Ninduwara!%20I%20visited%20your%20ZenArtz%20portfolio%20and%20would%20love%20to%20discuss%20a%20project." target="_blank" class="btn-secondary">Chat on WhatsApp</a>
+                    <a href="https://wa.me/94755981229?text=Hi%20Ninduwara!%20I%20visited%20your%20ZenArtz%20portfolio%20and%20would%20love%20to%20discuss%20a%20project." target="_blank" rel="noopener" class="btn-secondary">Chat on WhatsApp</a>
                 </div>
 
-                <!-- Services & Tools Strip -->
                 <div class="tools-strip">
-                    <span class="tools-label">Core Toolkit:</span>
+                    <span class="tools-label">Core Toolkit</span>
                     <div class="tools-list">
-                        <div class="tool-pill"><img src="icons/illustrator.png" alt="Illustrator"> Illustrator</div>
-                        <div class="tool-pill"><img src="icons/photoshop.png" alt="Photoshop"> Photoshop</div>
-                        <div class="tool-pill"><img src="icons/premiere.png" alt="Premiere Pro"> Premiere Pro</div>
-                        <div class="tool-pill"><img src="icons/aftereffects.png" alt="After Effects"> After Effects</div>
-                        <div class="tool-pill"><img src="icons/capcut.png" alt="CapCut"> CapCut</div>
+                        <div class="tool-pill"><img src="icons/illustrator.png" alt="" width="18" height="18"> Illustrator</div>
+                        <div class="tool-pill"><img src="icons/photoshop.png" alt="" width="18" height="18"> Photoshop</div>
+                        <div class="tool-pill"><img src="icons/premiere.png" alt="" width="18" height="18"> Premiere Pro</div>
+                        <div class="tool-pill"><img src="icons/aftereffects.png" alt="" width="18" height="18"> After Effects</div>
+                        <div class="tool-pill"><img src="icons/capcut.png" alt="" width="18" height="18"> CapCut</div>
                     </div>
                 </div>
             </div>
 
-            <div class="hero-visual reveal fade-up" style="transition-delay: 0.15s;">
+            <div class="hero-visual reveal">
                 <div class="portrait-card">
-                    <img src="me.png" alt="Lithika Ninduwara Perera" class="portrait-img">
+                    <img src="me.png" alt="Lithika Ninduwara Perera" class="portrait-img" fetchpriority="high">
                     <div class="portrait-caption">
                         <strong>Lithika Ninduwara Perera</strong>
                         <span>Brand Designer & Video Editor</span>
@@ -78,16 +76,15 @@
         </div>
     </header>
 
-    <!-- Featured Brand Projects (Auto-loaded from Pages CMS) -->
+    <!-- Featured Brand Projects (Newest First) -->
     <section class="container section-block" id="featured">
-        <div class="section-header reveal fade-up">
+        <div class="section-header reveal">
             <div>
                 <span class="section-tag">PORTFOLIO SHOWCASE</span>
                 <h2>Featured Brand Projects</h2>
-                <p class="section-sub">Click any project to view the full brand presentation and mockups.</p>
+                <p class="section-sub">Newest work appears first. Click any project to inspect the full brand presentation.</p>
             </div>
 
-            <!-- Category Filter Pills -->
             <div class="filter-bar" id="filterBar">
                 <button class="filter-btn active" data-filter="All">All</button>
                 <button class="filter-btn" data-filter="Branding">Branding</button>
@@ -97,36 +94,63 @@
         </div>
 
         <div class="portfolio-grid" id="featuredGrid">
-            <!-- Automatically populated from projects.json -->
             <p class="loading-text">Loading latest projects...</p>
         </div>
     </section>
 
-    <!-- Category Collections (Logos, Social, Posters, Packaging, Leaflets) -->
-    <section class="container section-block" id="collections">
-        <div class="section-header reveal fade-up">
+    <!-- Embedded TimeLiners Video Portfolio Window -->
+    <section class="container section-block" id="video-edits">
+        <div class="section-header reveal">
             <div>
-                <span class="section-tag">DESIGN ARCHIVE</span>
-                <h2>Browse by Category</h2>
-                <p class="section-sub">Explore full collections across social media, print, packaging, and logo design.</p>
+                <span class="section-tag">MOTION & VIDEO PRODUCTION</span>
+                <h2>Video Editing Portfolio</h2>
+                <p class="section-sub">Browse my commercial edits, reels, and motion graphics live via TimeLiners.</p>
             </div>
+            <a href="https://timeliners.lk/zenartz" target="_blank" rel="noopener" class="btn-secondary">Open Fullscreen ↗</a>
         </div>
 
-        <div class="collections-grid" id="collectionsGrid">
-            <!-- Automatically populated from projects.json -->
+        <div class="embed-window reveal">
+            <div class="window-topbar">
+                <div class="window-dots">
+                    <span></span><span></span><span></span>
+                </div>
+                <div class="window-url">https://timeliners.lk/zenartz</div>
+                <a href="https://timeliners.lk/zenartz" target="_blank" rel="noopener" class="window-ext">Visit Site ↗</a>
+            </div>
+            <div class="iframe-wrap">
+                <iframe 
+                    src="https://timeliners.lk/zenartz" 
+                    title="ZenArtz Video Editing Portfolio on TimeLiners"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
         </div>
     </section>
 
-    <!-- About & Studio Process -->
+    <!-- Category Collections -->
+    <section class="container section-block" id="collections">
+        <div class="section-header reveal">
+            <div>
+                <span class="section-tag">DESIGN ARCHIVE</span>
+                <h2>Browse by Category</h2>
+                <p class="section-sub">Full collections across social media, print, packaging, and logo design.</p>
+            </div>
+        </div>
+
+        <div class="collections-grid" id="collectionsGrid"></div>
+    </section>
+
+    <!-- About Section -->
     <section class="container section-block" id="about">
-        <div class="section-header reveal fade-up">
+        <div class="section-header reveal">
             <div>
                 <span class="section-tag">ABOUT ZENARTZ</span>
                 <h2>Design backed by structure & clarity</h2>
             </div>
         </div>
 
-        <div class="about-grid reveal fade-up">
+        <div class="about-grid reveal">
             <div class="studio-card">
                 <h3>Who I Am</h3>
                 <p class="card-lead">Lithika Ninduwara Perera — Creative Freelancer based in Sri Lanka.</p>
@@ -172,8 +196,8 @@
         </div>
     </section>
 
-    <!-- Welcoming Contact Footer -->
-    <footer id="contact" class="container reveal fade-up">
+    <!-- Contact Footer -->
+    <footer id="contact" class="container reveal">
         <div class="cta-banner">
             <div class="cta-text">
                 <span class="section-tag">LET'S WORK TOGETHER</span>
@@ -181,24 +205,24 @@
                 <p>Send a quick message on WhatsApp or email with your idea, and I'll get back to you with a clear timeline and package options.</p>
             </div>
             <div class="cta-buttons">
-                <a href="https://wa.me/94755981229?text=Hi%20Ninduwara!%20I'd%20like%20to%20start%20a%20project%20with%20ZenArtz." target="_blank" class="btn-primary">WhatsApp: +94 75 598 1229</a>
+                <a href="https://wa.me/94755981229?text=Hi%20Ninduwara!%20I'd%20like%20to%20start%20a%20project%20with%20ZenArtz." target="_blank" rel="noopener" class="btn-primary">WhatsApp: +94 75 598 1229</a>
                 <a href="mailto:zenartzsl@gmail.com" class="btn-secondary">zenartzsl@gmail.com</a>
             </div>
         </div>
 
         <div class="footer-bottom">
             <div class="footer-brand">
-                <img src="logo.png" alt="ZenArtz" class="nav-logo">
+                <img src="logo.png" alt="ZenArtz" class="nav-logo" width="30" height="30">
                 <span>ZenArtz Studio © 2026</span>
             </div>
             <div class="footer-socials">
-                <a href="https://timeliners.lk/zenartz" target="_blank">TimeLiners Portfolio</a>
-                <a href="https://www.tiktok.com/@zen.artz" target="_blank">TikTok (@zen.artz)</a>
+                <a href="https://timeliners.lk/zenartz" target="_blank" rel="noopener">TimeLiners Portfolio</a>
+                <a href="https://www.tiktok.com/@zen.artz" target="_blank" rel="noopener">TikTok (@zen.artz)</a>
             </div>
         </div>
     </footer>
 
-    <!-- Project Case Study Lightbox Modal -->
+    <!-- Project Modal -->
     <div id="projectPopup" class="modal">
         <div class="modal-backdrop" onclick="closePopup()"></div>
         <div class="modal-shell">
